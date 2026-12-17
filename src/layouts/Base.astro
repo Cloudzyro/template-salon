@@ -25,7 +25,6 @@ const schema = {
     "@type": "PostalAddress",
     streetAddress: site.address.street,
     addressLocality: site.address.city,
-    addressRegion: site.address.region,
     postalCode: site.address.postal,
   },
 };
@@ -39,7 +38,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -67,7 +66,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
       <nav aria-label="Main">
         <ul>
           {links.map((l) => <li><a href={l.href} aria-current={path === l.href ? "page" : undefined}>{l.label}</a></li>)}
-          <li><a href={site.giftCardUrl}>Gift cards</a></li>
+          <li><a href={site.giftCardUrl}>Gift vouchers</a></li>
         </ul>
       </nav>
       <a class="btn btn-primary btn-sm book" href={site.bookingUrl}>Book online</a>
@@ -75,7 +74,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
         <summary>Menu</summary>
         <ul>
           {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
-          <li><a href={site.giftCardUrl}>Gift cards</a></li>
+          <li><a href={site.giftCardUrl}>Gift vouchers</a></li>
           <li><a href={site.bookingUrl}>Book online</a></li>
         </ul>
       </details>
@@ -87,7 +86,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
       <div class="wrap cols">
         <div>
           <p class="fname">{site.name}</p>
-          <p class="muted">{site.address.street}, {site.address.city}, {site.address.region} {site.address.postal}</p>
+          <p class="muted">{site.address.street}, {site.address.city} {site.address.postal}</p>
           <p class="muted"><a href={`tel:${site.phone.replace(/[^\d+]/g, "")}`}>{site.phone}</a> &middot; <a href={`mailto:${site.email}`}>{site.email}</a></p>
         </div>
         <dl>
@@ -95,7 +94,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
         </dl>
         <ul>
           {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
-          <li><a href={site.giftCardUrl}>Gift cards</a></li>
+          <li><a href={site.giftCardUrl}>Gift vouchers</a></li>
           {site.social.map((s) => <li><a href={s.url}>{s.label}</a></li>)}
         </ul>
       </div>

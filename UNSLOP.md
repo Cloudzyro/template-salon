@@ -13,9 +13,9 @@ Slop level: light. Built against the signs from the start; the audit found a few
 
 ## Direction
 
-- Product: the site of a neighborhood hair salon, so clients can read the price list, choose a stylist and book
+- Product: the site of a neighbourhood hair salon, so clients can read the price list, choose a stylist and book
 - Character: warm, exact about prices, quietly confident
-- World: a colorist's station, a swatch ring, mirror light, a printed price card
+- World: a colourist's station, a swatch ring, mirror light, a printed price card
 - Moments: the swatch ring of 24 shades across the hero; the price menu set in aligned columns by level
 - Signature: the small swatch chip that marks each service category (menu, jump links, gallery shades)
 
@@ -28,3 +28,7 @@ Slop level: light. Built against the signs from the start; the audit found a few
 
 screenshot-2: Services menu with prices by level
 screenshot-3: Stylists page, Master and Senior levels
+
+## UK edition (17 December 2026)
+
+Rewritten for a British salon: Albion Row Salon, Stoke Newington, north London. UK English (colour, grey, blow-dry, gift vouchers, specialities), pounds with VAT included and a London phone number and postcode.

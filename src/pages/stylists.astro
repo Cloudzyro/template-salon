@@ -4,7 +4,7 @@ import Portrait from "../components/Portrait.astro";
 import { site, stylists, levels } from "../data/site";
 ---
 
-<Base title="Stylists" description="Meet the stylists at Juniper Row Salon, their levels, specialties and days in the studio.">
+<Base title="Stylists" description="Meet the stylists at Albion Row Salon, their levels, specialities and days in the studio.">
   <header class="page-head">
     <div class="wrap">
       <h1>The stylists</h1>
@@ -31,7 +31,7 @@ import { site, stylists, levels } from "../data/site";
                     <p class="muted">{s.pronouns && <>{s.pronouns} &middot; </>}With us since {s.since}</p>
                     <p>{s.bio}</p>
                     <dl>
-                      <div><dt>Specialties</dt><dd>{s.specialties.join(", ")}</dd></div>
+                      <div><dt>Specialities</dt><dd>{s.specialties.join(", ")}</dd></div>
                       <div><dt>In the studio</dt><dd>{s.days}</dd></div>
                     </dl>
                     <a class="btn btn-line btn-sm" href={s.bookingUrl || site.bookingUrl}>Book with {s.name.split(" ")[0]}</a>

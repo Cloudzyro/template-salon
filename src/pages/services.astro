@@ -3,11 +3,11 @@ import Base from "../layouts/Base.astro";
 import { site, menu, levels } from "../data/site";
 ---
 
-<Base title="Services and prices" description="Cuts, color, lightening, treatments, brows and makeup, with starting prices by stylist level and times.">
+<Base title="Services and prices" description="Cuts, colour, lightening, treatments, brows and make-up, with starting prices by stylist level and times.">
   <header class="page-head">
     <div class="wrap">
       <h1>Services and prices</h1>
-      <p class="lede">Starting prices in dollars by stylist level, and how long each service takes. We confirm the final price at your consultation, never as a surprise at the desk.</p>
+      <p class="lede">Starting prices by stylist level, VAT included, and how long each service takes. We confirm the final price at your consultation, never as a surprise at the desk.</p>
       <nav class="jump" aria-label="Menu sections">
         {menu.map((c) => <a href={`#${c.id}`}><span class="chip" style={`background:${c.chip}`}></span>{c.name}</a>)}
       </nav>
@@ -43,7 +43,7 @@ import { site, menu, levels } from "../data/site";
                       </th>
                       <td class="num muted">{s.minutes} min</td>
                       {levels.map((l) => (
-                        <td class="num">{s.prices[l.id] === null ? <span class="muted" aria-label="Not offered">n/a</span> : `$${s.prices[l.id]}`}</td>
+                        <td class="num">{s.prices[l.id] === null ? <span class="muted" aria-label="Not offered">n/a</span> : `£${s.prices[l.id]}`}</td>
                       ))}
                     </tr>
                   ))}

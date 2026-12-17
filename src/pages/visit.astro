@@ -20,13 +20,13 @@ const tel = `tel:${site.phone.replace(/[^\d+]/g, "")}`;
           {site.hours.map((h) => <div><dt>{h.days}</dt><dd>{h.time}</dd></div>)}
         </dl>
         <h2 class="mt">Find us</h2>
-        <p>{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.postal}</p>
+        <p>{site.address.street}<br />{site.address.city} {site.address.postal}</p>
         <p><a href={site.mapsUrl}>Open in maps</a> &middot; <a href={tel}>{site.phone}</a></p>
-        <p class="muted">Two-hour street parking on Juniper Row and a free lot behind the library.</p>
+        <p class="muted">Pay-by-phone parking on the side streets, and Stoke Newington station is a 6-minute walk. Buses 73, 106 and 476 stop outside.</p>
       </div>
       <div class="ask">
         <h2>Ask us something</h2>
-        <p class="muted">Questions about color, a wedding party or a gift card. For appointments, booking online is quickest.</p>
+        <p class="muted">Questions about colour, a wedding party or a gift voucher. For appointments, booking online is quickest.</p>
         <Form subject={`Question for ${site.name}`} submitLabel="Send question" thanks="Thank you. We'll reply within one working day.">
           <div class="fields">
             <label class="field"><span>Your name</span><input name="name" autocomplete="name" required /></label>

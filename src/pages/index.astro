@@ -42,7 +42,7 @@ const from = (prices: Record<string, number | null>) => Math.min(...Object.value
             <a href={`/services#${c.id}`}>
               <span class="chip" style={`background:${c.chip}`}></span>
               <span class="cname">{c.name}</span>
-              <span class="muted">{c.services.length} services, from ${Math.min(...c.services.map((s) => from(s.prices)))}</span>
+              <span class="muted">{c.services.length} services, from £{Math.min(...c.services.map((s) => from(s.prices)))}</span>
             </a>
           </li>
         ))}
@@ -107,7 +107,7 @@ const from = (prices: Record<string, number | null>) => Math.min(...Object.value
         <h2>{home.giftTitle}</h2>
         <p class="lede">{home.giftText}</p>
       </div>
-      <a class="btn btn-primary" href={site.giftCardUrl}>Buy a gift card</a>
+      <a class="btn btn-primary" href={site.giftCardUrl}>Buy a gift voucher</a>
     </div>
   </section>
 </Base>
